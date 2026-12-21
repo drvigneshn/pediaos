@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Founder — Dr Vignesh N · PediaOS</title>
-<meta name="description" content="Dr Vignesh N, Pediatrician (MBBS, DNB Pediatrics, AFIH), founder of PediaOS and creator of Code Blue Companion.">
+<meta name="description" content="Dr Vignesh N, Pediatrician (MBBS, DNB Pediatrics, AFIH), founder of PediaOS: Code Blue Companion, Pediatric ER Companion, Dose Companion, Carb Companion and PALS Companion.">
 <link rel="canonical" href="https://pediaos.com/founder.html">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#13294b">
@@ -32,6 +32,14 @@
   .list li{background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:14px 18px;}
   .list b{display:block; font-weight:600;}
   .list span{font-size:14px; color:var(--dim);}
+  .tags{list-style:none; display:flex; flex-wrap:wrap; gap:8px;}
+  .tags li{background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:7px 14px; font-size:14.5px;}
+  .list.built{grid-template-columns:1fr 1fr;}
+  @media (max-width:760px){ .list.built{grid-template-columns:1fr;} }
+  .list.built li{padding:0;}
+  .list.built a{display:block; margin:0; padding:14px 18px; color:var(--ink); font-size:inherit; font-weight:inherit; text-decoration:none; border-radius:14px;}
+  .list.built a:hover{background:var(--surface2);}
+  .list.built em{font-style:normal; font-size:11.5px; font-weight:600; color:var(--dim); background:var(--surface2); border-radius:6px; padding:1px 7px; margin-left:6px; vertical-align:2px;}
   .list a{display:inline-block; color:var(--teal-text); font-weight:600; font-size:13.5px; padding:10px 6px; margin:-6px 0 -10px;}
   .colh{font-family:'IBM Plex Sans',sans-serif; font-size:13px; font-weight:600; text-transform:uppercase; letter-spacing:.08em; color:var(--dim); margin-bottom:14px;}
 </style>
@@ -62,7 +70,8 @@
       <span class="eyebrow">Founder, PediaOS</span>
       <h1>Dr Vignesh N</h1>
       <div class="quals">Pediatrician &middot; MBBS, DNB Pediatrics, AFIH</div>
-      <p>I trained in pediatrics at Kanchi Kamakoti CHILDS Trust Hospital, Chennai, across the emergency department, wards, NICU and PICU. After being part of many pediatric codes, I started building Code Blue Companion in my final year of residency &mdash; and founded PediaOS to build more tools like it for pediatric teams.</p>
+      <p>I trained in pediatrics at Kanchi Kamakoti CHILDS Trust Hospital, Chennai, across the emergency department, wards, NICU and PICU. After being part of many pediatric codes, I started building Code Blue Companion in my final year of residency, and founded PediaOS to build more tools like it.</p>
+      <p>PediaOS now covers much more than the resuscitation room: emergency protocols, everyday prescribing in the OPD, diabetes care at home, and simulation teaching. Each app starts from a problem I have seen at the bedside.</p>
     </div>
   </div>
 
@@ -85,6 +94,30 @@
         </ul>
       </div>
     </div>
+  </section>
+
+  <section>
+    <h2 class="colh">Interests</h2>
+    <ul class="tags">
+      <li>Pediatric emergency &amp; resuscitation</li>
+      <li>Safe weight-based prescribing</li>
+      <li>Type 1 diabetes in children</li>
+      <li>Simulation &amp; resuscitation teaching</li>
+      <li>Pediatric infectious diseases</li>
+      <li>Clinical decision-support software</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="colh">What I&rsquo;ve built</h2>
+    <ul class="list built">
+      <li><a href="code-blue-companion.html"><b>Code Blue Companion</b><span>Pediatric resuscitation console: weight-based doses, arrest timers and voice prompts. On Google Play.</span></a></li>
+      <li><a href="er-companion.html"><b>Pediatric ER Companion</b><span>Weight-based emergency protocols, a drug library and clinical scores for the pediatric ER.</span></a></li>
+      <li><a href="dose-companion.html"><b>Dose Companion</b><span>Everyday pediatric prescribing: doses in ml and tablets for Indian strengths.</span></a></li>
+      <li><a href="carb-companion.html"><b>Carb Companion <em>Beta</em></b><span>Carb counting for Indian meals with an insulin dose calculator for type 1 diabetes.</span></a></li>
+      <li><a href="pals-companion.html"><b>PALS Companion</b><span>A simulated bedside monitor for resuscitation teaching, run from the instructor&rsquo;s phone.</span></a></li>
+      <li><a href="auscultation-simulator.html"><b>Auscultation Simulator <em>Coming soon</em></b><span>Learning heart and breath sounds in children.</span></a></li>
+    </ul>
   </section>
 
   <section>
